@@ -1,0 +1,118 @@
+.footer-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 24px 36px;
+  background-color: transparent;
+  width: 100%;
+  margin-top: auto;
+}
+
+.footer-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  max-width: 600px;
+  width: 100%;
+  padding: 24px;
+  border-radius: var(--radius-lg);
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(226, 232, 240, 0.6);
+  box-shadow: var(--shadow-sm);
+  transition: all 0.3s ease;
+}
+
+.footer-card:hover {
+  box-shadow: var(--shadow-md);
+  border-color: rgba(203, 213, 225, 0.8);
+}
+
+.footer-icons-group {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.footer-icon-btn {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  outline: none;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.footer-social-icon {
+  color: #64748b;
+  font-size: 18px;
+  transition: all 0.25s ease;
+}
+
+.footer-icon-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.google-btn:hover .footer-social-icon {
+  color: #ea4335;
+}
+
+.twitter-btn:hover .footer-social-icon {
+  color: #1da1f2;
+}
+
+.instagram-btn:hover .footer-social-icon {
+  color: #e1306c;
+}
+
+.youtube-btn:hover .footer-social-icon {
+  color: #ff0000;
+}
+
+.contact-heading {
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+  color: var(--text-primary);
+  margin: 0 0 6px;
+  letter-spacing: -0.2px;
+}
+
+.footer-tagline {
+  font-family: var(--font-body);
+  font-size: 13.5px;
+  color: var(--text-muted);
+  margin: 0;
+  text-align: center;
+}
+
+@media screen and (max-width: 767px) {
+  .footer-container {
+    padding: 32px 16px 28px;
+  }
+
+  .footer-card {
+    padding: 20px 16px;
+  }
+
+  .footer-icon-btn {
+    width: 38px;
+    height: 38px;
+  }
+
+  .footer-social-icon {
+    font-size: 16px;
+  }
+}

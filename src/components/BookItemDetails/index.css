@@ -1,0 +1,200 @@
+.book-details-route-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #f8fafc;
+}
+
+.book-details-main-content {
+  flex: 1;
+  max-width: 900px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 40px 24px 20px;
+}
+
+.book-details-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  padding: 36px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+}
+
+.book-details-top-section {
+  display: flex;
+  gap: 32px;
+}
+
+.book-details-cover-img {
+  width: 180px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  flex-shrink: 0;
+}
+
+.book-details-meta {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.book-details-title {
+  font-family: 'Roboto', sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0 0 10px;
+}
+
+.book-details-author {
+  font-family: 'Roboto', sans-serif;
+  font-size: 16px;
+  color: #64748b;
+  margin: 0 0 16px;
+}
+
+.book-details-rating-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.book-details-rating-label {
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: #475569;
+}
+
+.book-details-star-icon {
+  color: #f59e0b;
+  font-size: 16px;
+}
+
+.book-details-rating-val {
+  font-family: 'Roboto', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.book-details-status-row {
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  color: #475569;
+  margin: 0;
+}
+
+.book-details-status-val {
+  color: #0284c7;
+  font-weight: 600;
+}
+
+.book-details-separator {
+  border: none;
+  border-top: 1px solid #e2e8f0;
+  margin: 28px 0;
+}
+
+.book-details-bottom-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.book-details-about-block {
+  display: flex;
+  flex-direction: column;
+}
+
+.book-details-about-heading {
+  font-family: 'Roboto', sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: #1e293b;
+  margin: 0 0 8px;
+}
+
+.book-details-about-text {
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  line-height: 24px;
+  color: #475569;
+  margin: 0;
+}
+
+/* Failure View */
+.book-details-failure-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 16px;
+  text-align: center;
+}
+
+.book-details-failure-img {
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+.book-details-failure-text {
+  font-family: 'Roboto', sans-serif;
+  font-size: 16px;
+  color: #475569;
+  margin: 0 0 20px;
+  font-weight: 500;
+}
+
+.book-details-try-again-btn {
+  background-color: #0284c7;
+  color: #ffffff;
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 24px;
+  cursor: pointer;
+}
+
+.book-details-try-again-btn:hover {
+  background-color: #0369a1;
+}
+
+/* Mobile Responsiveness */
+@media screen and (max-width: 767px) {
+  .book-details-main-content {
+    padding: 24px 16px;
+  }
+
+  .book-details-card {
+    padding: 20px 16px;
+  }
+
+  .book-details-top-section {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .book-details-cover-img {
+    width: 140px;
+    height: 195px;
+  }
+
+  .book-details-title {
+    font-size: 20px;
+  }
+
+  .book-details-meta {
+    align-items: center;
+  }
+}
