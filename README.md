@@ -1,16 +1,22 @@
-# React + Vite
+# BookHub — Book Discovery App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+BookHub is a responsive book discovery app where readers can explore top-rated titles, search and filter books by reading shelf, and view details about each book and its author. Sign in to browse the library and manage reading categories such as **Read**, **Currently Reading**, and **Want to Read**.
 
-Currently, two official plugins are available:
+## Technologies used
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **React** for building interactive app pages and reusable components
+- **JavaScript and JSX** for application behavior and UI structure
+- **CSS** for responsive layouts and styling
+- **React Router** for page navigation and protected routes
+- **CCBP Book Hub API** for login and book catalog data
+- **Vite** for local development and production builds
+- **React Slick** and **React Icons** for book carousels and interface icons
 
-## React Compiler
+## Run locally
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```sh
+npm install
+npm run dev
+```
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+The app uses the CCBP Book Hub API, so internet access is required for login and book data.
